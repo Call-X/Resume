@@ -31,7 +31,7 @@
           "startDate": "2023-12-01",
           "endDate": "2024-05-31",
           "highlights": [
-              "Damage Car Tracking API >> Building a part of the app (Models, Views, Serializers, Urls) '\n' Using Python - Django-Rest '\n' Implementing messaging service with Twillio messaging service '\n' Data Extraction with Azure Ai '\n' Making testing part with pytest"
+              "Damage Car Tracking API >> Building a part of the app (Models, Views, Serializers, Urls) °°° Using Python - Django-Rest °°° Implementing messaging service with Twillio messaging service °°° Data Extraction with Azure Ai °°° Making testing part with pytest"
           ],
           "summary": "Build a Damage Car Tracking application"
       },
@@ -41,7 +41,7 @@
           "startDate": "2022-06-01",
           "endDate": "2022-11-01",
           "highlights": [
-              " OpenClassrooms project '\n' Redesigning a modular architecture '\n' Using Docker '\n' Integrating a CI/CD pipeline using CircleCI and Heroku for deployment."
+              " OpenClassrooms project >> Redesigning a modular architecture °°° Using Docker °°° Integrating a CI/CD pipeline using CircleCI and Heroku for deployment."
           ],
           "summary": "Scale a Django application using a modular architecture Reduction of various technical debts on the project"
       },
@@ -50,7 +50,7 @@
           "position": "Python/Django Junior Developer (Backend) ",
           "startDate": "2022-09-01",
           "endDate": "2022-09-05",
-          "highlights": [" OpenClassrooms project '\n' Using Python"],
+          "highlights": ["Replicate folder °°° Making test with pytest °°° Using Python"],
           "summary": " Veeam Software is a society which the global leader in data protection asked me to develop a small program that synchronizes two folders: source and replica. The program should maintain a full, identical copy of source folder at replica folder"
       },
       {
@@ -59,7 +59,7 @@
           "startDate": "2022-05-01",
           "endDate": "2022-09-01",
           "highlights": [
-              " OpenClassrooms project '\n' Working on an API with Django REST Framework '\n' Using Inomnia to test the endpoints & creating a Swagger Insomnia API documentation."
+              " OpenClassrooms project >> Working on an API with Django REST Framework °°° Using Inomnia to test the endpoints & creating a Swagger Insomnia API documentation."
           ],
           "summary": " Create a secure RESTful API using Django-Rest Framework"
       },
@@ -69,17 +69,17 @@
           "startDate": "2022-03-01",
           "endDate": "2022-05-01",
           "highlights": [
-              " OpenClassrooms project '\n' Using Django '\n' Backend based on Python and using Django Framework '\n' Frontend based on HTML5, CSS3 & JavaScript. Database based on SQL LITE 3 "
+              " OpenClassrooms project >> Using Django °°° Backend based on Python and using Django Framework °°° Frontend based on HTML5, CSS3 & JavaScript. Database based on SQL LITE 3 "
           ],
           "summary": "Create a web application using Django to allow reviews or posts of book’s articles"
       },
       {
           "name": "Soflix Project",
           "position": "Python/Django Junior Developer (Backend) ",
-          "startDate": "2022-01-01",
+          "startDate": "2022-01-01", 
           "endDate": "2022-03-01",
           "highlights": [
-              " OpenClassrooms project '\n' Frontend Focus '\n' Using JavaScript for reactivity '\n' HTML5 '\n' CSS3"
+              " OpenClassrooms project >> Frontend Focus °°° Using JavaScript for reactivity °°° HTML5 °°° CSS3"
           ],
           "summary": "Develop a user interface for python website application like Netflix. Develop the frontend of an application with HTML5 and CSS3. Interact with an API with JavaScript"
       },
@@ -89,7 +89,7 @@
           "startDate": "2022-01-01",
           "endDate": "2022-03-01",
           "highlights": [
-              " OpenClassrooms project '\n' Python '\n' Working on a BruteForce algorithm and smarter algorithm"
+              " OpenClassrooms project >> Python °°° Working on a BruteForce algorithm and smarter algorithm"
           ],
           "summary": "AlgoInvest & Trade is an investment society who would like to develop an algorithm to optimize the way to get more money in the best way."
       },
@@ -99,7 +99,7 @@
           "startDate": "2022-01-01",
           "endDate": "2022-03-01",
           "highlights": [
-              " OpenClassrooms project '\n' only working on terminal console '\n' Python '\n' SQL '\n' Working on a MVC pattern"
+              " OpenClassrooms project >> only working on terminal console °°° Python °°° SQL °°° Working on a MVC pattern"
           ],
           "summary": "A Chess Club wish to get an application to manage Tournaments Chess Event off line and produce reports in the link with Tournaments"
       },
@@ -109,7 +109,7 @@
           "startDate": "2022-01-01",
           "endDate": "2022-03-01",
           "highlights": [
-              " OpenClassrooms project '\n' Python '\n' Data '\n' Working on a ETL"
+              " OpenClassrooms project >> Python °°° Data °°° Working on a ETL"
           ],
           "summary": "My team leader has asked me to develop a beta version of a program to track book prices at Books to Scrape, an online book retailer. It will be an on-demand application to retrieve prices at runtime"
       }
