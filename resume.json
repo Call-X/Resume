@@ -1,217 +1,215 @@
 {
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
-    "name": "Émile Miath",
-    "label": "Backend Developer Python/Django (Junior)",
-    "image": "./Avatar_CV_crop.jpg",
-    "email": "emile.miath.developer@gmail.com",
-    "phone": "",
-
-    "summary": "Def ShortDescription(self) :\n       «««\n             From the building design \n             to the code.\n             Former Architecte I was \n             specialised in 3D modeling of complex Forms.\n            A day, to solve an issue I \n\t    decided to explore what’s\n            inside the machine, ... \n            I was Hooked by the code \n                                                       »»»",
-    "location": {
-      "countryCode": "DE",
-      "address": "13359 BERLIN, Soldiner Kiez"
-    },
-    "profiles": [
-      {
-        "network": "LinkedIn",
-        "username": "Emile Miath",
-        "url": "https://www.linkedin.com/in/émile-miath-840b995b/"
+      "name": "Émile Miath",
+      "label": "Backend Developer Python/Django (Junior)",
+      "image": "./Avatar_CV_crop.jpg",
+      "email": "emile.miath.developer@gmail.com",
+      "phone": "",
+      "summary": "def ShortDescription (self) : From architectural design to the realm of coding. Initially starting my career as an architect specializing in 3D modeling of complex shapes, curiosity one day led me to explore the inner workings of the machine to solve a specific problem. This deep dive into the world of coding instantly captivated me, marking the beginning of an unwavering passion for software development. I was hooked by the code! »»»",
+      "location": {
+          "countryCode": "DE",
+          "address": "13359 BERLIN, Soldiner Kiez"
       },
-      {
-        "network": "GitHub",
-        "username": "Call-X",
-        "url": "https://github.com/Call-X"
-      }
-    ]
+      "profiles": [
+          {
+              "network": "LinkedIn",
+              "username": "Emile Miath",
+              "url": "https://www.linkedin.com/in/émile-miath-840b995b/"
+          },
+          {
+              "network": "GitHub",
+              "username": "Call-X",
+              "url": "https://github.com/Call-X"
+          }
+      ]
   },
   "work": [
-    {
-      "name": "Orange County Lettings Project",
-      "position": "Python/Django Junior Developer (backend) ",
-      "startDate": "2022-06-01",
-      "endDate": "2022-11-01",
-      "highlights": [" OpenClassrooms project >> Redesigning a modular architecture >>\n Using Docker >> Additionning a CI/CD pipeline using CircleCI and Heroku to deploy"],
-      "summary": "Scale a Django application using a modular architecture Reduction of various technical debts on the project"
-    },
-    {
-      "name": "Veeam Software",
-      "position": "Python/Django Junior Developer (backend) ",
-      "startDate": "2022-09-01",
-      "endDate": "2022-09-05",
-      "highlights": [" OpenClassrooms project >> Using Python"],
-      "summary": "Veeam Software, a socity which the global leader in data protection asked me to develop a small program that synchronizes two folders: source and replica. The program should maintain a full, identical copy of source folder at replica folder"
-    },
-    {
-      "name": "SoftDesk API Project",
-      "position": "Python/Django Junior Developer (backend) ",
-      "startDate": "2022-05-01",
-      "endDate": "2022-09-01",
-      "highlights": [" OpenClassrooms project >> Working on an API with Django REST Framework >> Using Inomnia to test the EndPoints.Creating a documenter Insomnia"],
-      "summary": " Create a secure RESTful API using Django-Rest Framework"
-    },
-    {
-      "name": "LITReview Project",
-      "position": "Python/Django Junior Developer (backend) ",
-      "startDate": "2022-03-01",
-      "endDate": "2022-05-01",
-      "highlights": [" OpenClassrooms project >> Using Django "],
-      "summary": "Create a web application using Django to allow reviews or posts of book’s articles : . Backend based on Python and using Django Framework. Frontend based on Css, Html, js, . Db based on Sqlite3"
-    },
-    {
-      "name": "Soflix Project",
-      "position": "Python/Django Junior Developer (backend) ",
-      "startDate": "2022-01-01",
-      "endDate": "2022-03-01",
-      "highlights": [" OpenClassrooms project >> Using JavaScript >> Html >> CSS"],
-      "summary": "Develop a user interface for python website application like Netflix. Develop the frontend of an application with HTML and CSS. Interact with an API with Java Script"
-    },
-    {
-      "name": "AlgoInvest-Trade",
-      "position": "Python/Django Junior Developer (backend) ",
-      "startDate": "2022-01-01",
-      "endDate": "2022-03-01",
-      "highlights": [" OpenClassrooms project >> Python >> Working on a BruteForce algorithme"],
-      "summary": "AlgoInvest & Trade is an investment society who would like to develop an algorithme to optimize the way to get more money in the best way."
-    },
-    {
-      "name": "Chessmat",
-      "position": "Python/Django Junior Developer (backend) ",
-      "startDate": "2022-01-01",
-      "endDate": "2022-03-01",
-      "highlights": [" OpenClassrooms project >> Python >> SQL >> Working on a MVC pattern"],
-      "summary": "Edouard, in charge of a Chess Club wish to get an application to manage Tournaments Chess Event off line and produce reports in the link with Tournaments"
-    },
-    {
-      "name": "Webscraping",
-      "position": "Python/Django Junior Developer (backend) ",
-      "startDate": "2022-01-01",
-      "endDate": "2022-03-01",
-      "highlights": [" OpenClassrooms project >> Python >> Data >> Woking on a ETL"],
-      "summary": "My team leader has asked me to develop a beta version of a program to track book prices at Books to Scrape, an online book retailer. It will be an on-demand application to retrieve prices at runtime"
-    }
+      {
+          "name": "GetSam Ai",
+          "position": "Python/Django Junior Developer (Backend) ",
+          "startDate": "2023-12-01",
+          "endDate": "2024-05-31",
+          "highlights": [
+              "Damage Car Tracking API >> Building a part of the app (Models, Views, Serializers, Urls) \\n Using Python - Django-Rest \\n Implementing messaging service with Twillio messaging service \\n Data Extraction with Azure Ai \\n Making testing part with pytest"
+          ],
+          "summary": "Build a Damage Car Tracking application"
+      },
+      {
+          "name": "Orange County Lettings Project",
+          "position": "Python/Django Junior Developer (Backend) ",
+          "startDate": "2022-06-01",
+          "endDate": "2022-11-01",
+          "highlights": [
+              " OpenClassrooms project \\n Redesigning a modular architecture \\n Using Docker \\n Integrating a CI/CD pipeline using CircleCI and Heroku for deployment."
+          ],
+          "summary": "Scale a Django application using a modular architecture Reduction of various technical debts on the project"
+      },
+      {
+          "name": "Veeam Software",
+          "position": "Python/Django Junior Developer (Backend) ",
+          "startDate": "2022-09-01",
+          "endDate": "2022-09-05",
+          "highlights": [" OpenClassrooms project \\n Using Python"],
+          "summary": " Veeam Software is a society which the global leader in data protection asked me to develop a small program that synchronizes two folders: source and replica. The program should maintain a full, identical copy of source folder at replica folder"
+      },
+      {
+          "name": "SoftDesk API Project",
+          "position": "Python/Django Junior Developer (Backend) ",
+          "startDate": "2022-05-01",
+          "endDate": "2022-09-01",
+          "highlights": [
+              " OpenClassrooms project \\n Working on an API with Django REST Framework \\n Using Inomnia to test the endpoints & creating a Swagger Insomnia API documentation."
+          ],
+          "summary": " Create a secure RESTful API using Django-Rest Framework"
+      },
+      {
+          "name": "LITReview Project",
+          "position": "Python/Django Junior Developer (Backend) ",
+          "startDate": "2022-03-01",
+          "endDate": "2022-05-01",
+          "highlights": [
+              " OpenClassrooms project \\n Using Django \\n Backend based on Python and using Django Framework \\n Frontend based on HTML5, CSS3 & JavaScript. Database based on SQL LITE 3 "
+          ],
+          "summary": "Create a web application using Django to allow reviews or posts of book’s articles"
+      },
+      {
+          "name": "Soflix Project",
+          "position": "Python/Django Junior Developer (Backend) ",
+          "startDate": "2022-01-01",
+          "endDate": "2022-03-01",
+          "highlights": [
+              " OpenClassrooms project \\n Frontend Focus \\n Using JavaScript for reactivity \\n HTML5 \\n CSS3"
+          ],
+          "summary": "Develop a user interface for python website application like Netflix. Develop the frontend of an application with HTML5 and CSS3. Interact with an API with JavaScript"
+      },
+      {
+          "name": "AlgoInvest-Trade",
+          "position": "Python/Django Junior Developer (Backend) ",
+          "startDate": "2022-01-01",
+          "endDate": "2022-03-01",
+          "highlights": [
+              " OpenClassrooms project \\n Python \\n Working on a BruteForce algorithm and smarter algorithm"
+          ],
+          "summary": "AlgoInvest & Trade is an investment society who would like to develop an algorithm to optimize the way to get more money in the best way."
+      },
+      {
+          "name": "Chessmat",
+          "position": "Python/Django Junior Developer (Backend) ",
+          "startDate": "2022-01-01",
+          "endDate": "2022-03-01",
+          "highlights": [
+              " OpenClassrooms project \\n only working on terminal console \\n Python \\n SQL \\n Working on a MVC pattern"
+          ],
+          "summary": "A Chess Club wish to get an application to manage Tournaments Chess Event off line and produce reports in the link with Tournaments"
+      },
+      {
+          "name": "Webscraping",
+          "position": "Python/Django Junior Developer (Backend) ",
+          "startDate": "2022-01-01",
+          "endDate": "2022-03-01",
+          "highlights": [
+              " OpenClassrooms project \\n Python \\n Data \\n Working on a ETL"
+          ],
+          "summary": "My team leader has asked me to develop a beta version of a program to track book prices at Books to Scrape, an online book retailer. It will be an on-demand application to retrieve prices at runtime"
+      }
   ],
   "education": [
-    {
-      "institution": "OpenClassrooms",
-      "area": "Application Backend, Application Frontend, API, CI/CD, Testing",
-      "studyType": "Python Developer ",
-      "startDate": "2021-03-31",
-      "endDate": "2022-06-30",
-      "score": "",
-      "courses": []
-    },
-    {
-      "institution": "Architecture School of Rouen ( France )",
-      "area": "Architecture & innovation",
-      "studyType": "State certificate",
-      "startDate": "2010-12-31",
-      "endDate": "2014-12-31",
-      "score": "Acknowledgement: Honours",
-      "courses": []
-    },
-    {
-      "institution": "Architecture School of HAnoï ( Vietnam ) ",
-      "area": "Architecture and Landscape",
-      "studyType": "",
-      "startDate": "2012-12-31",
-      "endDate": "2013-12-31",
-      "score": "",
-      "courses": []
-    }
+      {
+          "institution": "OpenClassrooms (online school)",
+          "area": "Application Backend, Application Frontend, API, WebScrapping, CI/CD, Testing",
+          "studyType": "Python Developer",
+          "startDate": "2021-03-31",
+          "endDate": "2022-06-30",
+          "score": "",
+          "courses": []
+      },
+      {
+          "institution": "Architecture School of Rouen (France)",
+          "area": "Architecture & innovation",
+          "studyType": "State certificate",
+          "startDate": "2010-12-31",
+          "endDate": "2014-12-31",
+          "score": "Acknowledgement: Honours",
+          "courses": []
+      },
+      {
+          "institution": "Architecture School of Hanoï (Vietnam) ",
+          "area": "Architecture and Landscape",
+          "studyType": "",
+          "startDate": "2012-12-31",
+          "endDate": "2013-12-31",
+          "score": "",
+          "courses": []
+      }
   ],
   "skills": [
-    {
-      "name": "Backend",
-      "level": "Junior",
-      "keywords": [
-        "Python",
-        "Django",
-        "Django-Rest / API Rest",
-        "Flask",
-        "SQL"
-    ]
-    },
-    {
-      "name": "DevOps",
-      "level": "Junior",
-      "keywords": [
-        "Docker",
-        "CircleCI",
-        "Heroku",
-        "Git hub Actions"
-    ]
-    },
-    {
-      "name": "Frontend",
-      "level": "Junior",
-      "keywords": [ 
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Bootstrap"
-     ]
-    },
-    {
-      "name": "Version Control",
-      "keywords": [
-        "Git"
-      ]
-    }
+      {
+          "name": "Backend",
+          "level": "Junior",
+          "keywords": [
+              "Python",
+              "Django",
+              "Django-Rest / API Rest",
+              "Flask",
+              "SQL"
+          ]
+      },
+      {
+          "name": "DevOps",
+          "level": "Junior",
+          "keywords": ["Docker", "CircleCI", "Heroku", "GitHub Actions"]
+      },
+      {
+          "name": "Frontend",
+          "level": "Junior",
+          "keywords": ["JavaScript", "HTML", "CSS", "Bootstrap"]
+      },
+      {
+          "name": "Version Control",
+          "keywords": ["Git"]
+      }
   ],
   "languages": [
-    {
-      "language": "French",
-      "fluency": "Native",
-      "keywords": [
-        "Native"
-    ]
-    },
-    {
-      "language": "English",
-      "fluency": "Intermed",
-      "keywords": [
-        "Intermed"
-    ]
-    },
-    {
-      "language": "German",
-      "fluency": "Beginner",
-      "keywords": [
-        "Beginner"
-    ]
-    }
+      {
+          "language": "French",
+          "fluency": "Native",
+          "keywords": ["Native"]
+      },
+      {
+          "language": "English",
+          "fluency": "Intermed",
+          "keywords": ["Intermed"]
+      },
+      {
+          "language": "German",
+          "fluency": "Beginner",
+          "keywords": ["Beginner"]
+      }
   ],
   "interests": [
-    {
-      "name": "Cyber & Security",
-      "keywords": [
-        "RaspberryPi 400",
-        "Kali Linux"
-      ]
-    },
-    {
-      "name": "Hobbies",
-      "keywords": [
-        "Electronic Music",
-        "Cooking"
-        
-      ]
-    }
+      {
+          "name": "Cyber & Security",
+          "keywords": ["RaspberryPi 400", "Kali Linux"]
+      },
+      {
+          "name": "Hobbies",
+          "keywords": ["Electronic Music", "Cooking"]
+      }
   ],
   "references": [
-    {
-      "name": "Kevin , Formind",
-      "reference": "I had the chance to collaborate with Emile on application development missions using the Django framework. His curiosity and his involvement allowed me to discover a professional personality, doing his best to meet the customer's needs. He likes what he does and is fully involved in the proposed problems. Despite his junior position, he has strong predisposition to be a very good developer with a good sense of customer relations and meeting deadlines. He also knows how to develop in an agile way and adapt his code daily"
-    },
-    {
-      "name": "Stéphane Marin",
-      "reference": "I have worked with Emile at two different companies and have known him from 2 years. Emile is the finest programmer I have ever had the pleasure to work with. He is a true self-starter and I have never known him to shy away from learning something new, often becoming an expert on the subject in a very short time. I will always attempt to hire him whenever I'm in the position to do so."
-    }  
+      {
+          "name": "Kevin , Formind",
+          "reference": "I had the chance to collaborate with Emile on application development missions using the Django framework. His curiosity and his involvement allowed me to discover a professional personality, doing his best to meet the customer's needs. He likes what he does and is fully involved in the proposed problems. Despite his junior position, he has strong predisposition to be a very good developer with a good sense of customer relations and meeting deadlines. He also knows how to develop in an agile way and adapt his code daily"
+      },
+      {
+          "name": "Stéphane Marin",
+          "reference": "I have worked with Emile at two different companies and have known him from 2 years. Emile is the finest programmer I have ever had the pleasure to work with. He is a true self-starter and I have never known him to shy away from learning something new, often becoming an expert on the subject in a very short time. I will always attempt to hire him whenever I'm in the position to do so."
+      }
   ],
   "projects": [],
   "meta": {
-    "version": "v1.0.0",
-    "canonical": "https://github.com/jsonresume/resume-schema/blob/v1.0.0/schema.json"
+      "version": "v1.0.0",
+      "canonical": "https://github.com/jsonresume/resume-schema/blob/v1.0.0/schema.json"
   }
 }
