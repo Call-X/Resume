@@ -101,11 +101,31 @@
     ],
     "projects": [
         {
-        "name": "Web portfolio",
-        "description": "Public portfolio built from scratch and deployed on a Unix VPS. https://REMPLACE_PAR_TON_URL",
-        "url": "https://REMPLACE_PAR_TON_URL",
+        "name": "Facial_Recognition_Application",
+        "description": "In-progress computer-vision project. Recognition currently works on celebrity faces.",
+        "startDate": "2026-06-01",
+        "endDate": "2026-09-28",
+        "highlights": [
+            "Built a facial recognition flow that identifies faces."
+        ],
+        "keywords": ["facial recognition", "computer vision"]
+        },
+        {
+        "name": "Conversational agent",
+        "description": "Working conversational agent with N8N.",
         "startDate": "DATE_DEBUT",
         "endDate": "DATE_FIN",
+        "highlights": [
+            "Built a conversational agent with N8N."
+        ],
+        "keywords": ["n8n","conversational agent"]
+        },
+        {
+        "name": "Web portfolio",
+        "description": "Public portfolio built from scratch and deployed on a VPS",
+        "url": "https://www.call-x.pro/",
+        "startDate": "2025-10-01",
+        "endDate": "2026-03-01",
         "highlights": [
             "Built the backend with Python and Django, and the interface with HTML, CSS, and JavaScript.",
             "Built a navigable 3D scene with Three.js, with a cyberpunk visual theme, encryption imagery, creative coding, and an arcade cabinet that hides an interaction.",
@@ -131,26 +151,6 @@
             "SSH",
             "Linux"
         ]
-        },
-        {
-        "name": "Facial_Recognition_Application",
-        "description": "In-progress computer-vision project. Recognition currently works on celebrity faces.",
-        "startDate": "DATE_DEBUT",
-        "endDate": "DATE_FIN",
-        "highlights": [
-            "Built a facial recognition flow that identifies faces."
-        ],
-        "keywords": ["facial recognition", "computer vision"]
-        },
-        {
-        "name": "Conversational agent",
-        "description": "Working conversational agent with N8N.",
-        "startDate": "DATE_DEBUT",
-        "endDate": "DATE_FIN",
-        "highlights": [
-            "Built a conversational agent with N8N."
-        ],
-        "keywords": ["n8n","conversational agent"]
         },
         {
         "name": "Orange County Lettings",
