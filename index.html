@@ -394,7 +394,7 @@ blockquote,
               <img src=".&#x2F;Avatar_CV_crop.jpg" alt="avatar">
             </div>
             <div id="text-header" >
-              <h1>Émile Miath<br><span>Backend Developer Python&#x2F;Django (Junior)</span></h1>
+              <h1>Émile Miath<br><span>SOC-Analyst&#x2F;Junior Security Engineer</span></h1>
             </div>
           </div>
         </div>
@@ -404,11 +404,49 @@ blockquote,
           <!-- ABOUT ME -->
           <div class="box">
             <h2><i class="fas fa-user ico"></i> About</h2>
-            <p>def ShortDescription (self) : From architectural design to the realm of coding. Initially starting my career as an architect specializing in 3D modeling of complex shapes, curiosity one day led me to explore the inner workings of the machine to solve a specific problem. This deep dive into the world of coding instantly captivated me, marking the beginning of an unwavering passion for software development. I was hooked by the code! »»»</p>
+            <p>From architectural design to the realm of coding. Initially starting my career as an architect specializing in 3D modeling of complex shapes, curiosity one day led me to explore the inner workings of the machine to solve a specific problem. This deep dive into the world of coding instantly captivated me, marking the beginning of an unwavering passion for software development. I was hooked by the code! »»» First into Python/Django backend development, then to web developpement, then into detection. Built a personal lab: A Decoy website made like a startup into new techonoly, IaS solutions. On it I implemented an HTTP, SSH, and FTP honeypots sending events to a homemade SIEM on Elasticsearch, with YARA rules and MITRE ATT&CK mapping, and a Flutter Web dashboard fed by WebSocket. This Dashboard geolocates public source IPs, reconstructs the cyber kill chain of each address from events and attempt logs, analyzes honeypot traffic in real time, store malwares into a sandbox and accepts dashboard sessions only from the operator host through an homemade WireGuard protocol. About Pentesting and Osint, I am using Nmap, Nikto, SpiderFoot, and Sherlock. Really interresting in Reverse Engineering, I intalled Arch Linux on my (Raspberry Pi 400). On it I installed Ghidra to study the composition malwares in the near future. Using Python, APIs with Django REST Framework, pytest, Docker, and CI/CD </p>
           </div>
           <!-- WORK EXPERIENCE -->
           <div class="box">
             <h2><i class= "fas fa-suitcase ico"></i> Work Experience</h2>
+              <div class="job clearfix">
+                <div class="row">
+                  <div class="details">
+                    <div class="where">
+                      Honeypot SIEM Lab
+                    </div>
+                    <div class="description">
+                      Personal detection lab. Decoy HTTP, SSH, and FTP services feed a homemade SIEM. Events are stored in Elasticsearch, scanned with YARA, and mapped to MITRE ATT&amp;CK. A Flutter Web dashboard streams alerts over WebSocket.
+                    </div>
+                    <div class="year">March 2026 – December 2026</div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="job-details col-xs-11">
+                    <div class="profession"></div>
+                    <div class="description">
+                      
+                      <div class="highlights">Highlights</div>
+                      <ul class="list-group">
+                        <li class="list-group-item">Implemented an HTTP honeypot with Flask and an SSH honeypot with Paramiko, plus an FTP honeypot.</li>
+                        <li class="list-group-item">Exposed lab operations through a REST API built with FastAPI on Python 3.11.</li>
+                        <li class="list-group-item">Stored and searched honeypot events in Elasticsearch 8.13 as the SIEM data store.</li>
+                        <li class="list-group-item">Detected malicious payloads with YARA rules through YARA-Python.</li>
+                        <li class="list-group-item">Mapped observed activity to MITRE ATT&CK.</li>
+                        <li class="list-group-item">Geolocated public source IPs that reached the honeypots and grouped them with GeoIP.</li>
+                        <li class="list-group-item">Reconstructed the cyber kill chain for each IP from events, attempt logs, and the ordered steps observed on the honeypot.</li>
+                        <li class="list-group-item">Analyzed honeypot traffic in real time from the dashboard.</li>
+                        <li class="list-group-item">Restricted dashboard access to the operator machine IP with WireGuard.</li>
+                        <li class="list-group-item">Built a Flutter Web dashboard and streamed events in real time with WebSocket.</li>
+                        <li class="list-group-item">Packaged the stack with Docker and Docker Compose on Ubuntu 22.04 LTS.</li>
+                        <li class="list-group-item">Terminated TLS and proxied traffic with Nginx, and restricted host access with UFW.</li>
+                        <li class="list-group-item">Ran CI/CD Pipeline with GitHub Actions and managed settings with python-dotenv.</li>
+                        <li class="list-group-item">Scanned the codebase and images with Bandit, Safety, Trivy, Flake8, and Black.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
               <div class="job clearfix">
                 <div class="row">
                   <div class="details">
@@ -420,34 +458,15 @@ blockquote,
                 </div>
                 <div class="row">
                   <div class="job-details col-xs-11">
-                    <div class="profession">Python&#x2F;Django Junior Developer (Backend) </div>
+                    <div class="profession">Junior Backend Developer, Python&#x2F;Django</div>
                     <div class="description">
-                      Build a Damage Car Tracking application
+                      Car damage tracking API.
                       <div class="highlights">Highlights</div>
                       <ul class="list-group">
-                        <li class="list-group-item">Damage Car Tracking API >> Building a part of the app (Models, Views, Serializers, Urls) °°° Using Python - Django-Rest °°° Implementing messaging service with Twillio messaging service °°° Data Extraction with Azure Ai °°° Making testing part with pytest</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="job clearfix">
-                <div class="row">
-                  <div class="details">
-                    <div class="where">
-                      Orange County Lettings Project
-                    </div>
-                    <div class="year">June 2022 – November 2022</div>
-                  </div>
-                </div>
-                <div class="row">
-                  <div class="job-details col-xs-11">
-                    <div class="profession">Python&#x2F;Django Junior Developer (Backend) </div>
-                    <div class="description">
-                      Scale a Django application using a modular architecture Reduction of various technical debts on the project
-                      <div class="highlights">Highlights</div>
-                      <ul class="list-group">
-                        <li class="list-group-item"> OpenClassrooms project >> Redesigning a modular architecture °°° Using Docker °°° Integrating a CI/CD pipeline using CircleCI and Heroku for deployment.</li>
+                        <li class="list-group-item">Built models, views, serializers, and URLs with Python and Django REST Framework.</li>
+                        <li class="list-group-item">Integrated Twilio as the messaging service.</li>
+                        <li class="list-group-item">Implemented data extraction with Azure AI.</li>
+                        <li class="list-group-item">Wrote tests with pytest.</li>
                       </ul>
                     </div>
                   </div>
@@ -464,149 +483,54 @@ blockquote,
                 </div>
                 <div class="row">
                   <div class="job-details col-xs-11">
-                    <div class="profession">Python&#x2F;Django Junior Developer (Backend) </div>
+                    <div class="profession">Junior Backend Developer, Python</div>
                     <div class="description">
-                       Veeam Software is a society which the global leader in data protection asked me to develop a small program that synchronizes two folders: source and replica. The program should maintain a full, identical copy of source folder at replica folder
+                      Technical assignment: keep a replica folder identical to a source folder.
                       <div class="highlights">Highlights</div>
                       <ul class="list-group">
-                        <li class="list-group-item">Replicate folder °°° Making test with pytest °°° Using Python</li>
+                        <li class="list-group-item">Developed a Python program that synchronizes a source folder to a replica folder.</li>
+                        <li class="list-group-item">Wrote tests with pytest.</li>
                       </ul>
                     </div>
                   </div>
                 </div>
               </div>
-              <div class="job clearfix">
-                <div class="row">
-                  <div class="details">
-                    <div class="where">
-                      SoftDesk API Project
-                    </div>
-                    <div class="year">May 2022 – September 2022</div>
-                  </div>
-                </div>
-                <div class="row">
-                  <div class="job-details col-xs-11">
-                    <div class="profession">Python&#x2F;Django Junior Developer (Backend) </div>
-                    <div class="description">
-                       Create a secure RESTful API using Django-Rest Framework
-                      <div class="highlights">Highlights</div>
-                      <ul class="list-group">
-                        <li class="list-group-item"> OpenClassrooms project >> Working on an API with Django REST Framework °°° Using Inomnia to test the endpoints & creating a Swagger Insomnia API documentation.</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="job clearfix">
-                <div class="row">
-                  <div class="details">
-                    <div class="where">
-                      LITReview Project
-                    </div>
-                    <div class="year">March 2022 – May 2022</div>
-                  </div>
-                </div>
-                <div class="row">
-                  <div class="job-details col-xs-11">
-                    <div class="profession">Python&#x2F;Django Junior Developer (Backend) </div>
-                    <div class="description">
-                      Create a web application using Django to allow reviews or posts of book’s articles
-                      <div class="highlights">Highlights</div>
-                      <ul class="list-group">
-                        <li class="list-group-item"> OpenClassrooms project >> Using Django °°° Backend based on Python and using Django Framework °°° Frontend based on HTML5, CSS3 & JavaScript. Database based on SQL LITE 3 </li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="job clearfix">
-                <div class="row">
-                  <div class="details">
-                    <div class="where">
-                      Soflix Project
-                    </div>
-                    <div class="year">January 2022 – March 2022</div>
-                  </div>
-                </div>
-                <div class="row">
-                  <div class="job-details col-xs-11">
-                    <div class="profession">Python&#x2F;Django Junior Developer (Backend) </div>
-                    <div class="description">
-                      Develop a user interface for python website application like Netflix. Develop the frontend of an application with HTML5 and CSS3. Interact with an API with JavaScript
-                      <div class="highlights">Highlights</div>
-                      <ul class="list-group">
-                        <li class="list-group-item"> OpenClassrooms project >> Frontend Focus °°° Using JavaScript for reactivity °°° HTML5 °°° CSS3</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="job clearfix">
-                <div class="row">
-                  <div class="details">
-                    <div class="where">
-                      AlgoInvest-Trade
-                    </div>
-                    <div class="year">January 2022 – March 2022</div>
-                  </div>
-                </div>
-                <div class="row">
-                  <div class="job-details col-xs-11">
-                    <div class="profession">Python&#x2F;Django Junior Developer (Backend) </div>
-                    <div class="description">
-                      AlgoInvest & Trade is an investment society who would like to develop an algorithm to optimize the way to get more money in the best way.
-                      <div class="highlights">Highlights</div>
-                      <ul class="list-group">
-                        <li class="list-group-item"> OpenClassrooms project >> Python °°° Working on a BruteForce algorithm and smarter algorithm</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="job clearfix">
-                <div class="row">
-                  <div class="details">
-                    <div class="where">
-                      Chessmat
-                    </div>
-                    <div class="year">January 2022 – March 2022</div>
-                  </div>
-                </div>
-                <div class="row">
-                  <div class="job-details col-xs-11">
-                    <div class="profession">Python&#x2F;Django Junior Developer (Backend) </div>
-                    <div class="description">
-                      A Chess Club wish to get an application to manage Tournaments Chess Event off line and produce reports in the link with Tournaments
-                      <div class="highlights">Highlights</div>
-                      <ul class="list-group">
-                        <li class="list-group-item"> OpenClassrooms project >> only working on terminal console °°° Python °°° SQL °°° Working on a MVC pattern</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="job clearfix">
-                <div class="row">
-                  <div class="details">
-                    <div class="where">
-                      Webscraping
-                    </div>
-                    <div class="year">January 2022 – March 2022</div>
-                  </div>
-                </div>
-                <div class="row">
-                  <div class="job-details col-xs-11">
-                    <div class="profession">Python&#x2F;Django Junior Developer (Backend) </div>
-                    <div class="description">
-                      My team leader has asked me to develop a beta version of a program to track book prices at Books to Scrape, an online book retailer. It will be an on-demand application to retrieve prices at runtime
-                      <div class="highlights">Highlights</div>
-                      <ul class="list-group">
-                        <li class="list-group-item"> OpenClassrooms project >> Python °°° Data °°° Working on a ETL</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
+          </div>
+          <!-- PROJECTS -->
+          <div class="box">
+            <h2><i class= "fas fa-code-branch ico"></i> Projects</h2>
+            <ul class="list-group">
+              <li class="list-group-item">
+                <span style="font-weight:bold">Web portfolio</span>: Public portfolio built from scratch and deployed on a Unix VPS. https:&#x2F;&#x2F;REMPLACE_PAR_TON_URL
+              </li>
+              <li class="list-group-item">
+                <span style="font-weight:bold">Facial_Recognition_Application</span>: In-progress computer-vision project. Recognition currently works on celebrity faces.
+              </li>
+              <li class="list-group-item">
+                <span style="font-weight:bold">Conversational agent</span>: Working conversational agent with N8N.
+              </li>
+              <li class="list-group-item">
+                <span style="font-weight:bold">Orange County Lettings</span>: OpenClassrooms. Modular Django architecture, Docker, CI&#x2F;CD.
+              </li>
+              <li class="list-group-item">
+                <span style="font-weight:bold">SoftDesk API</span>: OpenClassrooms. Secure REST API.
+              </li>
+              <li class="list-group-item">
+                <span style="font-weight:bold">LITReview</span>: OpenClassrooms. Django application for book-article reviews.
+              </li>
+              <li class="list-group-item">
+                <span style="font-weight:bold">Soflix</span>: OpenClassrooms. Netflix-style interface consuming an API.
+              </li>
+              <li class="list-group-item">
+                <span style="font-weight:bold">AlgoInvest-Trade</span>: OpenClassrooms. Investment optimization algorithms.
+              </li>
+              <li class="list-group-item">
+                <span style="font-weight:bold">Chessmat</span>: OpenClassrooms. Offline chess tournament manager.
+              </li>
+              <li class="list-group-item">
+                <span style="font-weight:bold">Books to Scrape tracker</span>: OpenClassrooms. On-demand price collection.
+              </li>
+            </ul>
           </div>
         </div>
         <div class="col-xs-12 col-sm-5">
@@ -615,12 +539,12 @@ blockquote,
             <h2><i class="fas fa-bullseye ico"></i> Contact</h2>
             <div class="contact-item">
               <div class="icon pull-left text-center"><span class="fas fa-map-marker fa-fw"></span></div>
-              <div class="title pull-right">13359 BERLIN, Soldiner Kiez</div>
+              <div class="title pull-right">12051 BERLIN</div>
               <div class="title  pull-right"> DE</div>
             </div>
             <div class="contact-item">
               <div class="icon pull-left text-center"><span class="fas fa-envelope fa-fw"></span></div>
-              <div class="title only pull-right"><a href="mailto:emile.miath.developer@gmail.com" target="_blank">emile.miath.developer@gmail.com</a></div>
+              <div class="title only pull-right"><a href="mailto:miath_emile_cyber-security@proton.me" target="_blank">miath_emile_cyber-security@proton.me</a></div>
             </div>
             <div class="contact-item">
               <div class="icon pull-left text-center"><span class="fab fa-linkedin fa-fw"></span></div>
@@ -631,6 +555,11 @@ blockquote,
               <div class="icon pull-left text-center"><span class="fab fa-github fa-fw"></span></div>
               <div class="title pull-right">GitHub</div>
               <div class="description pull-right"><a href="https:&#x2F;&#x2F;github.com&#x2F;Call-X" target="_blank">Call-X</a></div>
+            </div>
+            <div class="contact-item">
+              <div class="icon pull-left text-center"><span class="fab fa-portfolio fa-fw"></span></div>
+              <div class="title pull-right">Portfolio</div>
+              <div class="description pull-right"><a href="https:&#x2F;&#x2F;www.call-x.pro&#x2F;" target="_blank">Call-X</a></div>
             </div>
           </div>
           <!-- EDUCATION -->
@@ -643,7 +572,7 @@ blockquote,
                   <h3>OpenClassrooms (online school)</h3>
                   <div class="where"></div>
                   <p><i class= "fas fa-graduation-cap ico"></i> Python Developer</p>
-                  <p>Application Backend, Application Frontend, API, WebScrapping, CI&#x2F;CD, Testing</p>
+                  <p>Backend applications, frontend, REST API, web scraping, CI&#x2F;CD, testing</p>
                 </div>
               </li>
               <li>
@@ -651,20 +580,20 @@ blockquote,
                 <div class="description pull-right">
                   <h3>Architecture School of Rouen (France)</h3>
                   <div class="where"></div>
-                  <p><i class= "fas fa-graduation-cap ico"></i> State certificate</p>
-                  <p>Architecture &amp; innovation</p>
+                  <p><i class= "fas fa-graduation-cap ico"></i> State-certified architect</p>
+                  <p>Architecture and innovation</p>
                   <p>
-                    Grade: Acknowledgement: Honours
+                    Grade: Honours
                   </p>
                 </div>
               </li>
               <li>
                 <div class="year pull-left">2012 2013</div>
                 <div class="description pull-right">
-                  <h3>Architecture School of Hanoï (Vietnam) </h3>
+                  <h3>Architecture School of Hanoi (Vietnam)</h3>
                   <div class="where"></div>
-                  
-                  <p>Architecture and Landscape</p>
+                  <p><i class= "fas fa-graduation-cap ico"></i> Exchange</p>
+                  <p>Architecture and landscape</p>
                 </div>
               </li>
             </ul>
@@ -674,15 +603,76 @@ blockquote,
             <h2><i class="fas fa-tasks ico"></i> Skills</h2>
             <div class="skills clearfix">
               <div class="item-skills">
+                  Recon and OSINT
+                  <span class="skill-level">Hands-on</span>
+              </div>
+              <div class="col-sm-offset-1 col-sm-12 clearfix">
+                <span class= "skill badge">Nmap</span>
+                <span class= "skill badge">Nikto</span>
+                <span class= "skill badge">SpiderFoot</span>
+                <span class= "skill badge">Sherlock</span>
+                <span class= "skill badge">OSINT</span>
+                <span class= "skill badge">Arch Linux</span>
+                <span class= "skill badge">Kali Linux</span>
+              </div>
+            </div>
+            <div class="skills clearfix">
+              <div class="item-skills">
+                  Security operations
+                  <span class="skill-level">Lab</span>
+              </div>
+              <div class="col-sm-offset-1 col-sm-12 clearfix">
+                <span class= "skill badge">SIEM</span>
+                <span class= "skill badge">Honeypot</span>
+                <span class= "skill badge">HTTP honeypot</span>
+                <span class= "skill badge">SSH honeypot</span>
+                <span class= "skill badge">FTP honeypot</span>
+                <span class= "skill badge">YARA</span>
+                <span class= "skill badge">YARA-Python</span>
+                <span class= "skill badge">MITRE ATT&CK</span>
+                <span class= "skill badge">Elasticsearch</span>
+                <span class= "skill badge">WebSocket</span>
+                <span class= "skill badge">UFW</span>
+                <span class= "skill badge">Nginx</span>
+              </div>
+            </div>
+            <div class="skills clearfix">
+              <div class="item-skills">
+                  Automation
+                  <span class="skill-level">Hands-on</span>
+              </div>
+              <div class="col-sm-offset-1 col-sm-12 clearfix">
+                <span class= "skill badge">n8n</span>
+              </div>
+            </div>
+            <div class="skills clearfix">
+              <div class="item-skills">
+                  Application security
+                  <span class="skill-level">Lab</span>
+              </div>
+              <div class="col-sm-offset-1 col-sm-12 clearfix">
+                <span class= "skill badge">Bandit</span>
+                <span class= "skill badge">Safety</span>
+                <span class= "skill badge">Trivy</span>
+                <span class= "skill badge">Flake8</span>
+                <span class= "skill badge">Black</span>
+              </div>
+            </div>
+            <div class="skills clearfix">
+              <div class="item-skills">
                   Backend
                   <span class="skill-level">Junior</span>
               </div>
               <div class="col-sm-offset-1 col-sm-12 clearfix">
                 <span class= "skill badge">Python</span>
+                <span class= "skill badge">Python 3.11</span>
                 <span class= "skill badge">Django</span>
-                <span class= "skill badge">Django-Rest / API Rest</span>
+                <span class= "skill badge">Django REST Framework</span>
+                <span class= "skill badge">FastAPI</span>
                 <span class= "skill badge">Flask</span>
+                <span class= "skill badge">Paramiko</span>
                 <span class= "skill badge">SQL</span>
+                <span class= "skill badge">pytest</span>
               </div>
             </div>
             <div class="skills clearfix">
@@ -692,9 +682,14 @@ blockquote,
               </div>
               <div class="col-sm-offset-1 col-sm-12 clearfix">
                 <span class= "skill badge">Docker</span>
+                <span class= "skill badge">Docker Compose</span>
+                <span class= "skill badge">GitHub Actions</span>
                 <span class= "skill badge">CircleCI</span>
                 <span class= "skill badge">Heroku</span>
-                <span class= "skill badge">GitHub Actions</span>
+                <span class= "skill badge">Nginx</span>
+                <span class= "skill badge">systemd</span>
+                <span class= "skill badge">Ubuntu</span>
+                <span class= "skill badge">python-dotenv</span>
               </div>
             </div>
             <div class="skills clearfix">
@@ -703,19 +698,24 @@ blockquote,
                   <span class="skill-level">Junior</span>
               </div>
               <div class="col-sm-offset-1 col-sm-12 clearfix">
+                <span class= "skill badge">Flutter</span>
+                <span class= "skill badge">Flutter Web</span>
                 <span class= "skill badge">JavaScript</span>
+                <span class= "skill badge">Three.js</span>
                 <span class= "skill badge">HTML</span>
                 <span class= "skill badge">CSS</span>
                 <span class= "skill badge">Bootstrap</span>
+                <span class= "skill badge">WebSocket</span>
               </div>
             </div>
             <div class="skills clearfix">
               <div class="item-skills">
-                  Version Control
+                  Version control
                   
               </div>
               <div class="col-sm-offset-1 col-sm-12 clearfix">
                 <span class= "skill badge">Git</span>
+                <span class= "skill badge">GitHub</span>
               </div>
             </div>
           </div>
@@ -724,33 +724,27 @@ blockquote,
             <h2><i class="fas fa-heart ico"></i> Interests</h2>
             <div class="interests clearfix">
               <div class="item-interests">
-                  Cyber &amp; Security
+                  Detection lab
               </div>
               <div class="col-sm-offset-1 col-sm-12 clearfix">
-                <span class= "interest badge">RaspberryPi 400</span>
-                <span class= "interest badge">Kali Linux</span>
-              </div>
-            </div>
-            <div class="interests clearfix">
-              <div class="item-interests">
-                  Hobbies
-              </div>
-              <div class="col-sm-offset-1 col-sm-12 clearfix">
-                <span class= "interest badge">Electronic Music</span>
-                <span class= "interest badge">Cooking</span>
+                <span class= "interest badge">Honeypots</span>
+                <span class= "interest badge">SIEM</span>
+                <span class= "interest badge">YARA</span>
+                <span class= "interest badge">MITRE ATT&CK</span>
+                <span class= "interest badge">Elasticsearch</span>
               </div>
             </div>
           </div>
           <div class="box">
             <h2><i class= "fas fa-check-square ico"></i> References</h2>
             <blockquote>
-              <div>I had the chance to collaborate with Emile on application development missions using the Django framework. His curiosity and his involvement allowed me to discover a professional personality, doing his best to meet the customer's needs. He likes what he does and is fully involved in the proposed problems. Despite his junior position, he has strong predisposition to be a very good developer with a good sense of customer relations and meeting deadlines. He also knows how to develop in an agile way and adapt his code daily</div>
+              <div>I had the chance to collaborate with Emile on application development missions using the Django framework. His curiosity and his involvement allowed me to discover a professional personality, doing his best to meet the customer's needs. He likes what he does and is fully involved in the proposed problems. Despite his junior position, he has strong predisposition to be a very good developer with a good sense of customer relations and meeting deadlines. He also knows how to develop in an agile way and adapt his code daily.</div>
               <footer>
-                <a href="" target= "_blank">Kevin , Formind</a>
+                <a href="" target= "_blank">Kevin, Formind</a>
               </footer>
             </blockquote><br>
             <blockquote>
-              <div>I have worked with Emile at two different companies and have known him from 2 years. Emile is the finest programmer I have ever had the pleasure to work with. He is a true self-starter and I have never known him to shy away from learning something new, often becoming an expert on the subject in a very short time. I will always attempt to hire him whenever I'm in the position to do so.</div>
+              <div>I have worked with Emile at two different companies and have known him for 2 years. Emile is the finest programmer I have ever had the pleasure to work with. He is a true self-starter and I have never known him to shy away from learning something new, often becoming an expert on the subject in a very short time. I will always attempt to hire him whenever I am in the position to do so.</div>
               <footer>
                 <a href="" target= "_blank">Stéphane Marin</a>
               </footer>

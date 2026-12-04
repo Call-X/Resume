@@ -3,6 +3,7 @@
     "cjs": "^0.0.11",
     "express": "^4.19.2",
     "jsonresume-theme-elegant": "^1.7.11",
+    "jsonresume-theme-even": "^0.27.0",
     "jsonresume-theme-kendall": "^0.2.0",
     "jsonresume-theme-mooser": "^0.2.3",
     "pug": "^3.0.2",
