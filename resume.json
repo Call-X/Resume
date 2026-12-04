@@ -2,14 +2,14 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
       "name": "Émile Miath",
-      "label": "Backend Developer Python/Django (Junior)",
+      "label": "SOC-Analyst/Junior Security Engineer",
       "image": "./Avatar_CV_crop.jpg",
-      "email": "emile.miath.developer@gmail.com",
+      "email": "miath_emile_cyber-security@proton.me",
       "phone": "",
-      "summary": "def ShortDescription (self) : From architectural design to the realm of coding. Initially starting my career as an architect specializing in 3D modeling of complex shapes, curiosity one day led me to explore the inner workings of the machine to solve a specific problem. This deep dive into the world of coding instantly captivated me, marking the beginning of an unwavering passion for software development. I was hooked by the code! »»»",
+      "summary": "From architectural design to the realm of coding. Initially starting my career as an architect specializing in 3D modeling of complex shapes, curiosity one day led me to explore the inner workings of the machine to solve a specific problem. This deep dive into the world of coding instantly captivated me, marking the beginning of an unwavering passion for software development. I was hooked by the code! »»» First into Python/Django backend development, then to web developpement, then into detection. Built a personal lab: A Decoy website made like a startup into new techonoly, IaS solutions. On it I implemented an HTTP, SSH, and FTP honeypots sending events to a homemade SIEM on Elasticsearch, with YARA rules and MITRE ATT&CK mapping, and a Flutter Web dashboard fed by WebSocket. This Dashboard geolocates public source IPs, reconstructs the cyber kill chain of each address from events and attempt logs, analyzes honeypot traffic in real time, store malwares into a sandbox and accepts dashboard sessions only from the operator host through an homemade WireGuard protocol. About Pentesting and Osint, I am using Nmap, Nikto, SpiderFoot, and Sherlock. Really interresting in Reverse Engineering, I intalled Arch Linux on my (Raspberry Pi 400). On it I installed Ghidra to study the composition malwares in the near future. Using Python, APIs with Django REST Framework, pytest, Docker, and CI/CD ",
       "location": {
           "countryCode": "DE",
-          "address": "13359 BERLIN, Soldiner Kiez"
+          "address": "12051 BERLIN"
       },
       "profiles": [
           {
@@ -21,195 +21,341 @@
               "network": "GitHub",
               "username": "Call-X",
               "url": "https://github.com/Call-X"
-          }
+          },
+          {
+            "network": "Portfolio",
+            "username": "Call-X",
+            "url": "https://www.call-x.pro/"
+        }
       ]
-  },
-  "work": [
-      {
-          "name": "GetSam Ai",
-          "position": "Python/Django Junior Developer (Backend) ",
-          "startDate": "2023-12-01",
-          "endDate": "2024-04-30",
-          "highlights": [
-              "Damage Car Tracking API >> Building a part of the app (Models, Views, Serializers, Urls) °°° Using Python - Django-Rest °°° Implementing messaging service with Twillio messaging service °°° Data Extraction with Azure Ai °°° Making testing part with pytest"
-          ],
-          "summary": "Build a Damage Car Tracking application"
-      },
-      {
-          "name": "Orange County Lettings Project",
-          "position": "Python/Django Junior Developer (Backend) ",
-          "startDate": "2022-06-01",
-          "endDate": "2022-11-01",
-          "highlights": [
-              " OpenClassrooms project >> Redesigning a modular architecture °°° Using Docker °°° Integrating a CI/CD pipeline using CircleCI and Heroku for deployment."
-          ],
-          "summary": "Scale a Django application using a modular architecture Reduction of various technical debts on the project"
-      },
-      {
-          "name": "Veeam Software",
-          "position": "Python/Django Junior Developer (Backend) ",
-          "startDate": "2022-09-01",
-          "endDate": "2022-09-05",
-          "highlights": ["Replicate folder °°° Making test with pytest °°° Using Python"],
-          "summary": " Veeam Software is a society which the global leader in data protection asked me to develop a small program that synchronizes two folders: source and replica. The program should maintain a full, identical copy of source folder at replica folder"
-      },
-      {
-          "name": "SoftDesk API Project",
-          "position": "Python/Django Junior Developer (Backend) ",
-          "startDate": "2022-05-01",
-          "endDate": "2022-09-01",
-          "highlights": [
-              " OpenClassrooms project >> Working on an API with Django REST Framework °°° Using Inomnia to test the endpoints & creating a Swagger Insomnia API documentation."
-          ],
-          "summary": " Create a secure RESTful API using Django-Rest Framework"
-      },
-      {
-          "name": "LITReview Project",
-          "position": "Python/Django Junior Developer (Backend) ",
-          "startDate": "2022-03-01",
-          "endDate": "2022-05-01",
-          "highlights": [
-              " OpenClassrooms project >> Using Django °°° Backend based on Python and using Django Framework °°° Frontend based on HTML5, CSS3 & JavaScript. Database based on SQL LITE 3 "
-          ],
-          "summary": "Create a web application using Django to allow reviews or posts of book’s articles"
-      },
-      {
-          "name": "Soflix Project",
-          "position": "Python/Django Junior Developer (Backend) ",
-          "startDate": "2022-01-01", 
-          "endDate": "2022-03-01",
-          "highlights": [
-              " OpenClassrooms project >> Frontend Focus °°° Using JavaScript for reactivity °°° HTML5 °°° CSS3"
-          ],
-          "summary": "Develop a user interface for python website application like Netflix. Develop the frontend of an application with HTML5 and CSS3. Interact with an API with JavaScript"
-      },
-      {
-          "name": "AlgoInvest-Trade",
-          "position": "Python/Django Junior Developer (Backend) ",
-          "startDate": "2022-01-01",
-          "endDate": "2022-03-01",
-          "highlights": [
-              " OpenClassrooms project >> Python °°° Working on a BruteForce algorithm and smarter algorithm"
-          ],
-          "summary": "AlgoInvest & Trade is an investment society who would like to develop an algorithm to optimize the way to get more money in the best way."
-      },
-      {
-          "name": "Chessmat",
-          "position": "Python/Django Junior Developer (Backend) ",
-          "startDate": "2022-01-01",
-          "endDate": "2022-03-01",
-          "highlights": [
-              " OpenClassrooms project >> only working on terminal console °°° Python °°° SQL °°° Working on a MVC pattern"
-          ],
-          "summary": "A Chess Club wish to get an application to manage Tournaments Chess Event off line and produce reports in the link with Tournaments"
-      },
-      {
-          "name": "Webscraping",
-          "position": "Python/Django Junior Developer (Backend) ",
-          "startDate": "2022-01-01",
-          "endDate": "2022-03-01",
-          "highlights": [
-              " OpenClassrooms project >> Python °°° Data °°° Working on a ETL"
-          ],
-          "summary": "My team leader has asked me to develop a beta version of a program to track book prices at Books to Scrape, an online book retailer. It will be an on-demand application to retrieve prices at runtime"
-      }
-  ],
-  "education": [
-      {
-          "institution": "OpenClassrooms (online school)",
-          "area": "Application Backend, Application Frontend, API, WebScrapping, CI/CD, Testing",
-          "studyType": "Python Developer",
-          "startDate": "2021-03-31",
-          "endDate": "2022-06-30",
-          "score": "",
-          "courses": []
-      },
-      {
-          "institution": "Architecture School of Rouen (France)",
-          "area": "Architecture & innovation",
-          "studyType": "State certificate",
-          "startDate": "2010-12-31",
-          "endDate": "2014-12-31",
-          "score": "Acknowledgement: Honours",
-          "courses": []
-      },
-      {
-          "institution": "Architecture School of Hanoï (Vietnam) ",
-          "area": "Architecture and Landscape",
-          "studyType": "",
-          "startDate": "2012-12-31",
-          "endDate": "2013-12-31",
-          "score": "",
-          "courses": []
-      }
-  ],
-  "skills": [
-      {
-          "name": "Backend",
-          "level": "Junior",
-          "keywords": [
-              "Python",
-              "Django",
-              "Django-Rest / API Rest",
-              "Flask",
-              "SQL"
-          ]
-      },
-      {
-          "name": "DevOps",
-          "level": "Junior",
-          "keywords": ["Docker", "CircleCI", "Heroku", "GitHub Actions"]
-      },
-      {
-          "name": "Frontend",
-          "level": "Junior",
-          "keywords": ["JavaScript", "HTML", "CSS", "Bootstrap"]
-      },
-      {
-          "name": "Version Control",
-          "keywords": ["Git"]
-      }
-  ],
-  "languages": [
-      {
-          "language": "French",
-          "fluency": "Native",
-          "keywords": ["Native"]
-      },
-      {
-          "language": "English",
-          "fluency": "Intermed",
-          "keywords": ["Intermed"]
-      },
-      {
-          "language": "German",
-          "fluency": "Beginner",
-          "keywords": ["Beginner"]
-      }
-  ],
-  "interests": [
-      {
-          "name": "Cyber & Security",
-          "keywords": ["RaspberryPi 400", "Kali Linux"]
-      },
-      {
-          "name": "Hobbies",
-          "keywords": ["Electronic Music", "Cooking"]
-      }
-  ],
-  "references": [
-      {
-          "name": "Kevin , Formind",
-          "reference": "I had the chance to collaborate with Emile on application development missions using the Django framework. His curiosity and his involvement allowed me to discover a professional personality, doing his best to meet the customer's needs. He likes what he does and is fully involved in the proposed problems. Despite his junior position, he has strong predisposition to be a very good developer with a good sense of customer relations and meeting deadlines. He also knows how to develop in an agile way and adapt his code daily"
-      },
-      {
-          "name": "Stéphane Marin",
-          "reference": "I have worked with Emile at two different companies and have known him from 2 years. Emile is the finest programmer I have ever had the pleasure to work with. He is a true self-starter and I have never known him to shy away from learning something new, often becoming an expert on the subject in a very short time. I will always attempt to hire him whenever I'm in the position to do so."
-      }
-  ],
-  "projects": [],
-  "meta": {
-      "version": "v1.0.0",
-      "canonical": "https://github.com/jsonresume/resume-schema/blob/v1.0.0/schema.json"
-  }
-}
+    },
+    "work": [
+        {
+        "name": "Honeypot SIEM Lab",
+        "description": "Personal detection lab. Decoy HTTP, SSH, and FTP services feed a homemade SIEM. Events are stored in Elasticsearch, scanned with YARA, and mapped to MITRE ATT&CK. A Flutter Web dashboard streams alerts over WebSocket.",
+        "startDate": "2026-03-01",
+        "endDate": "2026-12-20",
+        "highlights": [
+            "Implemented an HTTP honeypot with Flask and an SSH honeypot with Paramiko, plus an FTP honeypot.",
+            "Exposed lab operations through a REST API built with FastAPI on Python 3.11.",
+            "Stored and searched honeypot events in Elasticsearch 8.13 as the SIEM data store.",
+            "Detected malicious payloads with YARA rules through YARA-Python.",
+            "Mapped observed activity to MITRE ATT&CK.",
+            "Geolocated public source IPs that reached the honeypots and grouped them with GeoIP.",
+            "Reconstructed the cyber kill chain for each IP from events, attempt logs, and the ordered steps observed on the honeypot.",
+            "Analyzed honeypot traffic in real time from the dashboard.",
+            "Restricted dashboard access to the operator machine IP with WireGuard.",
+            "Built a Flutter Web dashboard and streamed events in real time with WebSocket.",
+            "Packaged the stack with Docker and Docker Compose on Ubuntu 22.04 LTS.",
+            "Terminated TLS and proxied traffic with Nginx, and restricted host access with UFW.",
+            "Ran CI/CD Pipeline with GitHub Actions and managed settings with python-dotenv.",
+            "Scanned the codebase and images with Bandit, Safety, Trivy, Flake8, and Black."
+
+        ],
+        "keywords": [
+            "SIEM",
+            "honeypot",
+            "HTTP",
+            "SSH",
+            "FTP",
+            "YARA",
+            "MITRE ATT&CK",
+            "GeoIP",
+            "Cyber Kill Chain",
+            "WireGuard",
+            "Elasticsearch",
+            "FastAPI",
+            "Flask",
+            "Paramiko",
+            "Python",
+            "Flutter",
+            "WebSocket",
+            "Docker",
+            "Nginx"
+        ]
+        },
+        {
+        "name": "GetSam Ai",
+        "position": "Junior Backend Developer, Python/Django",
+        "startDate": "2023-12-01",
+        "endDate": "2024-04-30",
+        "summary": "Car damage tracking API.",
+        "highlights": [
+            "Built models, views, serializers, and URLs with Python and Django REST Framework.",
+            "Integrated Twilio as the messaging service.",
+            "Implemented data extraction with Azure AI.",
+            "Wrote tests with pytest."
+        ]
+        },
+        {
+        "name": "Veeam Software",
+        "position": "Junior Backend Developer, Python",
+        "startDate": "2022-09-01",
+        "endDate": "2022-09-05",
+        "summary": "Technical assignment: keep a replica folder identical to a source folder.",
+        "highlights": [
+            "Developed a Python program that synchronizes a source folder to a replica folder.",
+            "Wrote tests with pytest."
+        ]
+        }
+    ],
+    "projects": [
+        {
+        "name": "Web portfolio",
+        "description": "Public portfolio built from scratch and deployed on a Unix VPS. https://REMPLACE_PAR_TON_URL",
+        "url": "https://REMPLACE_PAR_TON_URL",
+        "startDate": "DATE_DEBUT",
+        "endDate": "DATE_FIN",
+        "highlights": [
+            "Built the backend with Python and Django, and the interface with HTML, CSS, and JavaScript.",
+            "Built a navigable 3D scene with Three.js, with a cyberpunk visual theme, encryption imagery, creative coding, and an arcade cabinet that hides an interaction.",
+            "Tested the application with pytest and Coverage.",
+            "Served Django with Hypercorn behind Nginx, and managed the process with systemctl on the VPS.",
+            "Containerized the app with Docker and deployed it through a CI/CD pipeline.",
+            "Configured DNS, SSH access, firewall rules, and host permissions."
+        ],
+        "keywords": [
+            "Python",
+            "Django",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Three.js",
+            "pytest",
+            "Coverage",
+            "Nginx",
+            "Hypercorn",
+            "Docker",
+            "CI/CD",
+            "DNS",
+            "SSH",
+            "Linux"
+        ]
+        },
+        {
+        "name": "Facial_Recognition_Application",
+        "description": "In-progress computer-vision project. Recognition currently works on celebrity faces.",
+        "startDate": "DATE_DEBUT",
+        "endDate": "DATE_FIN",
+        "highlights": [
+            "Built a facial recognition flow that identifies faces."
+        ],
+        "keywords": ["facial recognition", "computer vision"]
+        },
+        {
+        "name": "Conversational agent",
+        "description": "Working conversational agent with N8N.",
+        "startDate": "DATE_DEBUT",
+        "endDate": "DATE_FIN",
+        "highlights": [
+            "Built a conversational agent with N8N."
+        ],
+        "keywords": ["n8n","conversational agent"]
+        },
+        {
+        "name": "Orange County Lettings",
+        "description": "OpenClassrooms. Modular Django architecture, Docker, CI/CD.",
+        "startDate": "2022-06-01",
+        "endDate": "2022-11-01",
+        "highlights": [
+            "Reorganized the application into a modular architecture.",
+            "Containerized the app with Docker.",
+            "Set up a CI/CD pipeline with CircleCI and deployed to Heroku."
+        ],
+        "keywords": ["Python", "Django", "Docker", "CircleCI", "Heroku"]
+        },
+        {
+        "name": "SoftDesk API",
+        "description": "OpenClassrooms. Secure REST API.",
+        "startDate": "2022-05-01",
+        "endDate": "2022-09-01",
+        "highlights": [
+            "Built a REST API with Django REST Framework.",
+            "Tested endpoints in Insomnia and wrote the API documentation in Swagger."
+        ],
+        "keywords": ["Python", "Django REST Framework", "Insomnia", "Swagger"]
+        },
+        {
+        "name": "LITReview",
+        "description": "OpenClassrooms. Django application for book-article reviews.",
+        "startDate": "2022-03-01",
+        "endDate": "2022-05-01",
+        "highlights": [
+            "Built the backend with Python and Django.",
+            "Built the frontend with HTML5, CSS3, and JavaScript.",
+            "Stored data in SQLite."
+        ],
+        "keywords": ["Python", "Django", "HTML", "CSS", "JavaScript", "SQLite"]
+        },
+        {
+        "name": "Soflix",
+        "description": "OpenClassrooms. Netflix-style interface consuming an API.",
+        "startDate": "2022-01-01",
+        "endDate": "2022-03-01",
+        "highlights": [
+            "Built the interface with HTML5 and CSS3.",
+            "Added client behavior with JavaScript against an API."
+        ],
+        "keywords": ["HTML", "CSS", "JavaScript"]
+        },
+        {
+        "name": "AlgoInvest-Trade",
+        "description": "OpenClassrooms. Investment optimization algorithms.",
+        "startDate": "2022-01-01",
+        "endDate": "2022-03-01",
+        "highlights": [
+            "Implemented a brute-force algorithm and a more efficient algorithm in Python."
+        ],
+        "keywords": ["Python", "algorithms"]
+        },
+        {
+        "name": "Chessmat",
+        "description": "OpenClassrooms. Offline chess tournament manager.",
+        "startDate": "2022-01-01",
+        "endDate": "2022-03-01",
+        "highlights": [
+            "Built a terminal application in Python with an MVC structure.",
+            "Stored tournament data in SQL and generated reports."
+        ],
+        "keywords": ["Python", "SQL", "MVC"]
+        },
+        {
+        "name": "Books to Scrape tracker",
+        "description": "OpenClassrooms. On-demand price collection.",
+        "startDate": "2022-01-01",
+        "endDate": "2022-03-01",
+        "highlights": [
+            "Built a Python ETL that collects book prices from Books to Scrape at runtime."
+        ],
+        "keywords": ["Python", "ETL", "web scraping"]
+        }
+    ],
+    "education": [
+        {
+        "institution": "OpenClassrooms (online school)",
+        "area": "Backend applications, frontend, REST API, web scraping, CI/CD, testing",
+        "studyType": "Python Developer",
+        "startDate": "2021-03-31",
+        "endDate": "2022-06-30",
+        "score": "",
+        "courses": []
+        },
+        {
+        "institution": "Architecture School of Rouen (France)",
+        "area": "Architecture and innovation",
+        "studyType": "State-certified architect",
+        "startDate": "2010-12-31",
+        "endDate": "2014-12-31",
+        "score": "Honours",
+        "courses": []
+        },
+        {
+        "institution": "Architecture School of Hanoi (Vietnam)",
+        "area": "Architecture and landscape",
+        "studyType": "Exchange",
+        "startDate": "2012-12-31",
+        "endDate": "2013-12-31",
+        "score": "",
+        "courses": []
+        }
+    ],
+    "skills": [
+        {
+        "name": "Recon and OSINT",
+        "level": "Hands-on",
+        "keywords": ["Nmap", "Nikto", "SpiderFoot", "Sherlock", "OSINT", "Arch Linux", "Kali Linux"]
+        },
+        {
+        "name": "Security operations",
+        "level": "Lab",
+        "keywords": [
+            "SIEM",
+            "Honeypot",
+            "HTTP honeypot",
+            "SSH honeypot",
+            "FTP honeypot",
+            "YARA",
+            "YARA-Python",
+            "MITRE ATT&CK",
+            "Elasticsearch",
+            "WebSocket",
+            "UFW",
+            "Nginx"
+        ]
+        },
+        {
+        "name": "Automation",
+        "level": "Hands-on",
+        "keywords": ["n8n"]
+        },
+        {
+        "name": "Application security",
+        "level": "Lab",
+        "keywords": ["Bandit", "Safety", "Trivy", "Flake8", "Black"]
+        },
+        {
+        "name": "Backend",
+        "level": "Junior",
+        "keywords": [
+            "Python",
+            "Python 3.11",
+            "Django",
+            "Django REST Framework",
+            "FastAPI",
+            "Flask",
+            "Paramiko",
+            "SQL",
+            "pytest"
+        ]
+        },
+        {
+        "name": "DevOps",
+        "level": "Junior",
+        "keywords": [
+            "Docker",
+            "Docker Compose",
+            "GitHub Actions",
+            "CircleCI",
+            "Heroku",
+            "Nginx",
+            "systemd",
+            "Ubuntu",
+            "python-dotenv"
+        ]
+        },
+        {
+        "name": "Frontend",
+        "level": "Junior",
+        "keywords": ["Flutter", "Flutter Web", "JavaScript", "Three.js", "HTML", "CSS", "Bootstrap", "WebSocket"]
+        },
+        {
+        "name": "Version control",
+        "keywords": ["Git", "GitHub"]
+        }
+    ],
+    "languages": [
+        { "language": "French", "fluency": "Native" },
+        { "language": "English", "fluency": "Intermediate" },
+        { "language": "German", "fluency": "Beginner" }
+    ],
+    "interests": [
+        {
+        "name": "Detection lab",
+        "keywords": ["Honeypots", "SIEM", "YARA", "MITRE ATT&CK", "Elasticsearch"]
+        }
+    ],
+    "references": [
+        {
+        "name": "Kevin, Formind",
+        "reference": "I had the chance to collaborate with Emile on application development missions using the Django framework. His curiosity and his involvement allowed me to discover a professional personality, doing his best to meet the customer's needs. He likes what he does and is fully involved in the proposed problems. Despite his junior position, he has strong predisposition to be a very good developer with a good sense of customer relations and meeting deadlines. He also knows how to develop in an agile way and adapt his code daily."
+        },
+        {
+        "name": "Stéphane Marin",
+        "reference": "I have worked with Emile at two different companies and have known him for 2 years. Emile is the finest programmer I have ever had the pleasure to work with. He is a true self-starter and I have never known him to shy away from learning something new, often becoming an expert on the subject in a very short time. I will always attempt to hire him whenever I am in the position to do so."
+        }
+    ],
+    "meta": {
+        "version": "v1.0.0",
+        "canonical": "https://github.com/jsonresume/resume-schema/blob/v1.0.0/schema.json"
+    }
+    }
